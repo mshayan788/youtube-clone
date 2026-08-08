@@ -1,0 +1,222 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.353);
+  animation: fadeIn 180ms ease-out;
+}
+
+.dialog {
+  position: relative;
+  width: min(100%, 578px);
+  min-height: 435px;
+  background: #212121;
+  color: #f1f1f1;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  animation: scaleIn 200ms ease-out;
+  margin-bottom: 148px;
+  display: block;
+}
+
+.title {
+     color: #f1f1f1;
+    letter-spacing: -1px;
+    margin: 0;
+    padding: 47px 72px 0 32px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.closeButton {
+     color: #fff;
+    cursor: pointer;
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    place-items: center;
+    width: 44px;
+    height: 45px;
+    font-size: 19px;
+    line-height: 1;
+    transition: background-color .16s, transform .16s;
+    display: grid;
+    position: absolute;
+    top: 6px;
+    right: 10px;
+
+}
+
+.closeButton:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.closeButton:active {
+  transform: scale(0.94);
+}
+
+.microphoneWrap {
+  position: absolute;
+  left: 50%;
+  bottom: 58px;
+  transform: translateX(-50%);
+}
+
+.microphoneButton {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 118px;
+  height: 118px;
+  border: 0;
+  border-radius: 50%;
+  background: #3f3f3f;
+  cursor: pointer;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.microphoneButton::before {
+  content: "";
+  position: absolute;
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  background: #cc0000;
+}
+
+.microphoneButton:hover {
+  background: #4a4a4a;
+  transform: scale(1.04);
+}
+
+.microphoneButton:active {
+  transform: scale(0.98);
+}
+
+.microphoneIcon {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 9px;
+  width: 18px;
+  height: 30px;
+  border: 4px solid #fff;
+  border-radius: 14px;
+;
+}
+
+.microphoneIcon::before {
+    content: "";
+    border: 4px solid #fff;
+    border-top: 0;
+    border-radius: 0 0 22px 22px;
+    width: 23px;
+    height: 9px;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.microphoneIcon::after {
+    content: "";
+    background: #fff;
+    border-radius: 3px;
+    width: 4px;
+    height: 7px;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    padding: 18px;
+  }
+
+  .dialog {
+    min-height: 360px;
+    border-radius: 14px;
+  }
+
+  .title {
+    padding: 28px 68px 0 28px;
+    font-size: 25px;
+  }
+
+  .microphoneButton {
+    width: 108px;
+    height: 108px;
+  }
+
+  .microphoneButton::before {
+    width: 72px;
+    height: 72px;
+  }
+}
+
+@media (max-width: 480px) {
+  .overlay {
+    align-items: flex-start;
+    padding: 72px 12px 12px;
+  }
+
+  .dialog {
+    min-height: 320px;
+    border-radius: 12px;
+  }
+
+  .title {
+    padding: 24px 60px 0 22px;
+    font-size: 22px;
+  }
+
+  .closeButton {
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+    font-size: 30px;
+  }
+
+  .microphoneWrap {
+    bottom: 44px;
+  }
+
+  .microphoneButton {
+    width: 96px;
+    height: 96px;
+  }
+
+  .microphoneButton::before {
+    width: 64px;
+    height: 64px;
+  }
+}

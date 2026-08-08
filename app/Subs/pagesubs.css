@@ -1,0 +1,56 @@
+
+.subs-page {
+  margin-left: 40px;
+  padding: 56px 32px 56px;
+}
+.avalible {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 30px 25px 0;
+}
+
+.avalible p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.subs-one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px 18px;
+    margin-right: -23px;
+
+    border: 1px solid rgba(255, 255, 255, 0.055);
+    border-radius: 50px;
+    background: var(--panel-soft);
+}
+
+.subs-one p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+}
+.subs-content-grid {
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    align-items: start;
+    gap: 20px;
+    margin-top: 21px;
+    margin-left: 24px;
+    display: grid;
+}
+
+
+.sidebar-hidden {
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+}
+
+.yt-sidebar {
+  transition: transform 0.25s ease;
+}

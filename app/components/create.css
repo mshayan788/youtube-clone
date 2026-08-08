@@ -1,0 +1,299 @@
+.create-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9997;
+  background: transparent;
+}
+
+.create-popup {
+    color: #f1f1f1;
+    background: #282828;
+    border-radius: 17px;
+    width: 193px;
+    padding: 4px 0;
+    animation: .15s ease-out createFadeIn;
+    position: fixed;
+    top: 49px;
+    right: 28px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px #00000073;
+}
+
+.create-menu-item {
+    color: #f1f1f1;
+    text-align: left;
+    cursor: pointer;
+    background: none;
+    border: 0;
+    align-items: center;
+    gap: 16px;
+    width: -37px;
+    height: 130px;
+    padding: 0 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    transition: background-color .14s;
+    display: flex;
+}
+
+.create-menu-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.create-icon {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+}
+
+.create-icon::before,
+.create-icon::after {
+  content: "";
+  position: absolute;
+}
+
+.create-icon-upload::before {
+  width: 18px;
+  height: 14px;
+  border: 2px solid #f1f1f1;
+  border-radius: 3px;
+}
+
+.create-icon-upload::after {
+    
+    border-top: 4px solid #0000;
+    border-bottom: 4px solid #0000;
+    border-left: 8px solid #fff;
+    position: absolute;
+    top: 8px;
+    left: 9px;
+}
+
+.create-icon-live::before,
+.create-icon-live::after{
+    content:"";
+    position:absolute;
+}
+
+.create-icon-live::before{
+    left:8px;
+    top:4px;
+
+    width:4px;
+    height:12px;
+
+    border:2px solid #f1f1f1;
+    border-radius:999px;
+}
+
+.create-icon-live::after{
+    left:50%;
+    top:50%;
+
+    width:22px;
+    height:22px;
+
+    transform:translate(-50%,-50%);
+
+    background:
+      radial-gradient(circle at center, transparent 6px, transparent 6px),
+      none;
+}
+
+/* Broadcast rings */
+
+.create-icon-live{
+
+    position:relative;
+
+    width:24px;
+    height:24px;
+}
+
+.create-icon-live{
+
+    background:
+      radial-gradient(circle at 50% 50%, transparent 4px, transparent 4px),
+      none;
+}
+
+.create-icon-live{
+    filter:drop-shadow(0 0 0 #fff);
+}
+
+.create-icon-live::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+    radial-gradient(circle at 50% 50%, transparent 6px, transparent 6px);
+}
+
+.create-icon-post{
+
+    position:relative;
+
+    width:24px;
+    height:24px;
+
+}
+
+.create-icon-post::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:2px;
+    top:2px;
+
+    width:16px;
+    height:16px;
+
+    border:2px solid #f1f1f1;
+
+    border-radius:2px;
+
+}
+
+.create-icon-post::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:11px;
+    height:2px;
+
+    background:#f1f1f1;
+
+    top:9px;
+    left:10px;
+
+    transform:rotate(-45deg);
+
+    box-shadow:
+      3px -3px 0 0 #f1f1f1;
+
+}
+/* ========================================
+   CREATE MENU — GO LIVE ICON
+   ======================================== */
+
+.live-icon {
+  width: 25px;
+  height: 27px;
+  display: block;
+  overflow: visible;
+}
+
+/* Center broadcast dot */
+.live-center {
+  fill: #f1f1f1;
+  stroke: none;
+}
+
+/* Left inner broadcast ring */
+.live-ring-left-inner {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Left outer broadcast ring */
+.live-ring-left-outer {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Right inner broadcast ring */
+.live-ring-right-inner {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Right outer broadcast ring */
+.live-ring-right-outer {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ========================================
+   CREATE MENU — CREATE POST ICON
+   ======================================== */
+
+.post-icon {
+  width: 26px;
+  height: 27px;
+  display: block;
+  overflow: visible;
+}
+
+/* Post/document outline */
+.post-box {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.6px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Main diagonal pencil body */
+.post-pencil-body {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.6px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Pencil writing point */
+.post-pencil-tip {
+  fill: #f1f1f1;
+  stroke: #f1f1f1;
+  stroke-width: 1px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Pencil end-cap / eraser divider */
+.post-pencil-eraser {
+  fill: none;
+  stroke: #f1f1f1;
+  stroke-width: 1.6px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@keyframes createFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 700px) {
+  .create-popup {
+    top: 56px;
+    right: 12px;
+    width: 230px;
+  }
+}
